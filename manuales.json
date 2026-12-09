@@ -158,6 +158,27 @@
         "kick",
         "chasis"
       ]
-    }
+    },
+    {
+  "id": "trackbot-platform",
+  "titulo": "TrackBot - Platform",
+  "nivel": "Explorer",
+  "estado": "publicado",
+  "pasos": null,
+  "descripcion": "Construye una plataforma de orugas de 38 pasos y elige el mecanismo Gripper o Kick desde el paso 39.",
+  "imagen": "portadas/trackbot-platform.png",
+  "url": "TrackBot-Platform/",
+  "palabras_clave": [
+    "TrackBot",
+    "orugas",
+    "robotica",
+    "modular",
+    "gripper",
+    "pinza",
+    "kick",
+    "pateador",
+    "inspirex"
+  ]
+}
   ]
 }

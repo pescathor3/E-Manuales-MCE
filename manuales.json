@@ -179,6 +179,54 @@
     "pateador",
     "inspirex"
   ]
-}
+    },
+    {
+  "id": "tren navideño",
+  "titulo": "Tren Navideño",
+  "nivel": "Starter",
+  "estado": "publicado",
+  "pasos": null,
+  "descripcion": "Construye un tren navideño rumbo al polo norte",
+  "imagen": "portadas/Tren Navideño.png",
+  "url": "https://pescathor3.github.io/E-Manuales-MCE/Tren_Navidad/",
+  "palabras_clave": [
+    "tren",
+    "navidad",
+    "invierno",
+    "modular"
+  ]
+     },
+    {
+  "id": "reno",
+  "titulo": "Reno",
+  "nivel": "Starter",
+  "estado": "publicado",
+  "pasos": null,
+  "descripcion": "Construye un Reno",
+  "imagen": "portadas/Reno.png",
+  "url": "https://pescathor3.github.io/E-Manuales-MCE/Reno/",
+  "palabras_clave": [
+    "reno",
+    "navidad",
+    "invierno",
+    "modular"
+  ]
+     },
+    {
+  "id": "trineo",
+  "titulo": "Trineo de Santa",
+  "nivel": "Starter",
+  "estado": "publicado",
+  "pasos": null,
+  "descripcion": "Construye un trineo y ayuda a Santa a entregar regalos",
+  "imagen": "portadas/Trineo Navideño.png",
+  "url": "https://pescathor3.github.io/E-Manuales-MCE/Trineo_Santa/",
+  "palabras_clave": [
+    "trineo",
+    "navidad",
+    "invierno",
+    "modular"
+  ]
+     }
   ]
 }
